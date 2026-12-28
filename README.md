@@ -144,6 +144,10 @@ docker compose run --rm app vendor/bin/pest
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
 
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the setup, the checks a pull request needs and how releases work.
+
 ## Credits
 
 - [Samuel Terra](https://github.com/samuelterra22)
