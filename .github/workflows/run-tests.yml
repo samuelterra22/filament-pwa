@@ -48,6 +48,11 @@ jobs:
 
       - name: Install dependencies
         run: |
+          # Composer refuses to install versions with published security advisories.
+          # Laravel 11 no longer gets fixes, and on PHP 8.2 the advisories also hide
+          # the Filament 4 releases that still run there, so the CI tests every
+          # supported combination with that check turned off.
+          composer config audit.block-insecure false
           composer require "laravel/framework:${{ matrix.laravel }}" "orchestra/testbench:${{ matrix.testbench }}" --no-interaction --no-update
           composer update --${{ matrix.stability }} --prefer-dist --no-interaction
 
